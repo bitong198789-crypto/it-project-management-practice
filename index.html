@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN" data-guest-only>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="IT 项目管理期末复习题。按章节、题型和待复习记录开练，整组交卷后查看参考答案。">
+  <meta name="theme-color" content="#142a24">
+  <title>IT 项目管理练习站</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="bank.js"></script>
+  <script defer src="practice.js"></script>
+  <script defer src="account.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="topbar">
+    <div class="shell bar-content">
+      <button class="brand" id="brand" type="button" aria-label="IT 项目管理练习站首页">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>IT 项目管理<span class="brand-secondary">练习站</span></span>
+      </button>
+      <nav class="top-links" aria-label="主导航">
+        <button type="button" data-nav="setup">开始练习</button>
+        <button type="button" data-nav="review">待复习 <span id="review-count" class="count-badge" hidden></span></button>
+        <button type="button" data-nav="history">练习记录</button>
+      </nav>
+      <button type="button" id="account-button" hidden class="outline account-button">邮箱登录</button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="shell footer"><span>IT 项目管理练习站</span><span id="storage-status" role="status">游客版 · 进度保存在当前浏览器</span></footer>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <div id="notice" role="status" class="notice" hidden></div>
+  <noscript><p class="shell">练习站需要启用 JavaScript。</p></noscript>
+</body>
+</html>
